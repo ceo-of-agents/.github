@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="ceo-of-agents, a Claude Code plugin and a Mac app. You're the CEO. Your agents are the company. A chief of staff and your departments, in one git repo you own. Next to it, the logo: an org tree with you on top, a chief of staff below, and three branches landing as commits on a git line.">
+  <img src="assets/banner.png" width="100%" alt="ceo-of-agents, a Claude Code plugin and a desktop app. You're the CEO. Your agents are the company. A chief of staff and your departments, in one git repo you own. Next to it, the logo: an org tree with you on top, a chief of staff below, and three branches landing as commits on a git line.">
 </p>
 
 <p align="center">
