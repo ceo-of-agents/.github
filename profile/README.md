@@ -18,7 +18,7 @@
 | Repository | What it is |
 |---|---|
 | [ceo-of-agents-core](https://github.com/ceo-of-agents/ceo-of-agents-core) | The Claude Code plugin: chief of staff, departments, approval gates. Start here. |
-| [ceo-of-agents-desktop](https://github.com/ceo-of-agents/ceo-of-agents-desktop) | The Mac app: chat with your chief of staff and see what waits on you, on your own Claude Code. |
+| [ceo-of-agents-desktop](https://github.com/ceo-of-agents/ceo-of-agents-desktop) | The desktop app for Mac and Windows (Windows is early): chat with your chief of staff and see what waits on you, on your own Claude Code. |
 <!-- | [ceo-of-agents-landing](https://github.com/ceo-of-agents/ceo-of-agents-landing) | The download page. | -->
 
 ## Get started
@@ -31,7 +31,7 @@
    ```
 
 2. In an empty folder, run `/ceo-of-agents:init-fleet` and answer the questions.
-3. Optional, on a Mac: [download the app](https://github.com/ceo-of-agents/ceo-of-agents-desktop/releases/latest) and open the org you just set up.
+3. Optional, on a Mac or on Windows 10/11 (early): [download the app](https://github.com/ceo-of-agents/ceo-of-agents-desktop/releases/latest) and open the org you just set up. The Windows installer is not signed yet: if SmartScreen warns, choose More info, then Run anyway.
 
 Full guide in the [plugin README](https://github.com/ceo-of-agents/ceo-of-agents-core#readme).
 
