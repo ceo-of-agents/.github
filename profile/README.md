@@ -19,6 +19,7 @@
 |---|---|
 | [ceo-of-agents-core](https://github.com/ceo-of-agents/ceo-of-agents-core) | The Claude Code plugin: chief of staff, departments, approval gates. Start here. |
 | [ceo-of-agents-desktop](https://github.com/ceo-of-agents/ceo-of-agents-desktop) | The desktop app for Mac and Windows (Windows is early): chat with your chief of staff and see what waits on you, on your own Claude Code. |
+| [design-system](https://github.com/ceo-of-agents/design-system) | The design system: tokens, fonts and React components shared by the app and the website, documented in Storybook. Work in progress. |
 <!-- | [ceo-of-agents-landing](https://github.com/ceo-of-agents/ceo-of-agents-landing) | The download page. | -->
 
 ## Get started
